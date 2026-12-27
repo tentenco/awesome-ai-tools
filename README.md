@@ -105,6 +105,7 @@
 - **[Runway](https://runwayml.com)** - AI视频生成和编辑平台 ⭐⭐⭐⭐⭐
 - **[Pika Labs](https://pika.art)** - 文本转视频生成工具 ⭐⭐⭐⭐
 - **[Synthesia](https://www.synthesia.io)** - AI虚拟主播视频制作 ⭐⭐⭐⭐
+- **[LobbyClip](https://www.lobbyclip.com/)** - 将两张照片生成为短双人视频，支持免费排版预览，视频按次付费。
 
 ### 视频编辑
 - **[Descript](https://www.descript.com)** - AI驱动的视频和播客编辑 ⭐⭐⭐⭐
